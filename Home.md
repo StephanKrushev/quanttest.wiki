@@ -11,3 +11,5 @@
 ` import numpy as np`
 
 ***
+
+![Activity diagram](https://github.com/StephanKrushev/quanttest/blob/master/Activity%20Activity%20diagram.jpg)
